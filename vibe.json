@@ -1,0 +1,24 @@
+{
+  "name": "\u6218\u56fd\u7b56",
+  "slug": "zhan-guo-ce",
+  "packageName": "com.tinkercraft.zhanguoce",
+  "version": "1.0.18",
+  "category": "games",
+  "price": "0.00",
+  "icon": "⚔️",
+  "iconImage": "icon.png",
+  "description": "\u6218\u56fd\u7b56\uff08\u8bd5\u73a9\u7248 v5.4\uff09\u2014 \u5955\u79cb\u5de5\u4f5c\u5ba4\u51fa\u54c1\u7684\u6218\u56fd\u9898\u6750\u7b56\u7565\u5361\u724c\u68cb\u76d8\u6e38\u620f\uff0c\u9009\u5b9a\u8bf8\u4faf\u56fd\u3001\u8c03\u9063\u5c06\u76f8\u519b\u58eb\u4e0e\u4ee4\u7b56\uff0c\u8fd0\u7b79\u6cb3\u5c71\u4e00\u51b3\u80dc\u8d1f\u3002Full standalone native Android app.",
+  "distribution": "private_release_gated",
+  "releaseTag": "v1.0.18",
+  "binaryName": "zhan-guo-ce.apk",
+  "ownerEmailSha256": "79fe13d2370c43a179fed82d2e32b60d72bd7212f5dae25f92f90a992bcc2d50",
+  "license": "PROPRIETARY",
+  "sourceVisibility": "private",
+  "screenshots": [
+    "screenshots/1.png",
+    "screenshots/2.png",
+    "screenshots/3.png",
+    "screenshots/4.png",
+    "screenshots/5.png"
+  ]
+}
